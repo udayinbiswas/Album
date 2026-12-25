@@ -22,71 +22,59 @@
   "cover": "photos/sin_1.jpg",
   "stops": [
     {
-      "id": "singapore",
-      "name": "Singapore",
-      "lat": 1.2903,
-      "lng": 103.8520,
+      "id": "little-india",
+      "name": "Little India",
+      "lat": 1.3065,
+      "lng": 103.8518,
       "from": "2026-09-10",
       "to": "2026-09-11",
       "arriveBy": "flight",
       "note": "",
-      "groups": [
-        {
-          "id": "little-india",
-          "name": "Little India",
-          "lat": 1.3065,
-          "lng": 103.8518,
-          "from": "2026-09-10",
-          "to": "2026-09-11",
-          "arriveBy": "flight",
-          "note": "",
-          "groups": []
-        },
-        {
-          "id": "sentosa",
-          "name": "Sentosa",
-          "lat": 1.248,
-          "lng": 103.830,
-          "from": "2026-09-10",
-          "to": "2026-09-11",
-          "arriveBy": "flight",
-          "note": "",
-          "groups": []
-        },
-        {
-          "id": "singapore-central-area",
-          "name": "Singapore Central Area",
-          "lat": 1.2917,
-          "lng": 103.8500,
-          "from": "2026-09-10",
-          "to": "2026-09-11",
-          "arriveBy": "flight",
-          "note": "",
-          "groups": []
-        },
-        {
-          "id": "pulau-ubin",
-          "name": "Pulau Ubin",
-          "lat": 1.40944,
-          "lng": 103.96000,
-          "from": "2026-09-10",
-          "to": "2026-09-11",
-          "arriveBy": "flight",
-          "note": "",
-          "groups": []
-        },
-        {
-          "id": "changi-airport",
-          "name": "Changi Airport",
-          "lat": 1.359167,
-          "lng": 103.989441,
-          "from": "2026-09-10",
-          "to": "2026-09-11",
-          "arriveBy": "flight",
-          "note": "",
-          "groups": []
-        }
-      ]
+      "groups": []
+    },
+    {
+      "id": "sentosa",
+      "name": "Sentosa",
+      "lat": 1.248,
+      "lng": 103.830,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "singapore-central-area",
+      "name": "Singapore Central Area",
+      "lat": 1.2917,
+      "lng": 103.8500,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "pulau-ubin",
+      "name": "Pulau Ubin",
+      "lat": 1.40944,
+      "lng": 103.96000,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "changi-airport",
+      "name": "Changi Airport",
+      "lat": 1.359167,
+      "lng": 103.989441,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
     }
   ]
 }
