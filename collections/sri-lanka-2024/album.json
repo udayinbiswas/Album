@@ -20,5 +20,105 @@
     "Others"
   ],
   "cover": "photos/mir_1.jpg",
-  "stops": []
+  "stops": [
+    {
+      "id": "colombo",
+      "name": "Colombo",
+      "lat": 6.9271,
+      "lng": 79.8612,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "sigiriya",
+      "name": "Sigiriya",
+      "lat": 7.9569,
+      "lng": 80.7597,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "kandy",
+      "name": "Kandy",
+      "lat": 7.2906,
+      "lng": 80.6337,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "ella",
+      "name": "Ella",
+      "lat": 6.8756,
+      "lng": 81.0463,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "yala",
+      "name": "Yala",
+      "lat": 6.62070,
+      "lng": 81.37750,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "mirissa",
+      "name": "Mirissa",
+      "lat": 5.94655,
+      "lng": 80.45831,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "weligama",
+      "name": "Weligama",
+      "lat": 5.9750,
+      "lng": 80.4297,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "galle",
+      "name": "Galle",
+      "lat": 6.0325,
+      "lng": 80.2172,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "colombo",
+      "name": "Colombo",
+      "lat": 6.9271,
+      "lng": 79.8612,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    }
+  ]
 }
