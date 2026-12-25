@@ -11,6 +11,12 @@
       "title": "Singapore",
       "subtitle": "17 Jul – 21 Jul 2025",
       "cover": "photos/thumbs/sin_1.jpg"
+    },
+    {
+      "id": "sri-lanka-2024",
+      "title": "Sri Lanka 2024",
+      "subtitle": "21 Dec – 28 Dec 2024",
+      "cover": "photos/thumbs/sin_1.jpg"
     }
   ]
 }
