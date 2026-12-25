@@ -55,6 +55,17 @@
       "groups": []
     },
     {
+      "id": "nuwara-eliya",
+      "name": "Nuwara Eliya",
+      "lat": 6.97078,
+      "lng": 80.78286,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
       "id": "ella",
       "name": "Ella",
       "lat": 6.8756,
