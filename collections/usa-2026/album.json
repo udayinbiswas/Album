@@ -283,7 +283,7 @@
       "from": "2026-09-15",
       "to": "2026-09-21",
       "arriveBy": "drive",
-      "note": "I spent a lovely week in San Jose from September 10 to 12 and September 15 to 21, staying at my uncle and aunt's home. I also visited the Adobe office for a few days, went on morning runs, and enjoyed lots of delicious homemade food. It was a wonderful mix of family time, work, and exploring the city!",
+      "note": "I spent a lovely week in San Jose, staying at my uncle and aunt's home. I also visited the Adobe office for a few days, went on morning runs, and enjoyed lots of delicious homemade food.",
       "groups": [
         {
           "category": "City Tour",
@@ -662,7 +662,7 @@
         },
         {
           "category": "Transport",
-          "caption": "When I arrived in Boston, I took the Silver Line bus from Boston Logan Airport to the South Station for free. Boston South Station provides excellent connectivity to other cities via bus and trains.",
+          "caption": "When I arrived in Boston Logan Airport, I took the free Silver Line bus to the South Station. South Station provides excellent connectivity to other cities via bus and trains.",
           "photos": [
             {
               "file": "photos/bos_1.jpg",
@@ -812,7 +812,7 @@
       "from": "2026-09-25",
       "to": "2026-09-25",
       "arriveBy": "other",
-      "note": "I spent a day exploring Cambridge on September 25, catching a 2.5$ subway ride from Boston. I visited the iconic Harvard University and MIT campus. I felt Harvard was a little overhyped. MIT, on the other hand, was a highlight! The campus had a great vibe, and the beautiful fall foliage around the university made the visit even more special.",
+      "note": "I spent a day exploring Cambridge, catching a 2.5$ subway ride from Boston. I visited the iconic Harvard University and MIT campus. I felt Harvard was a little overhyped. MIT, on the other hand, was a highlight! The beautiful fall foliage around the university made the visit even more special.",
       "groups": [
         {
           "category": "City Tour",
