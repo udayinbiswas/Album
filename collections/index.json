@@ -5,6 +5,12 @@
       "title": "USA",
       "subtitle": "10 Sep – 5 Oct 2026",
       "cover": "photos/thumbs/sfo_9.jpg"
+    },
+    {
+      "id": "singapore-2025",
+      "title": "Singapore",
+      "subtitle": "17 Jul – 21 Jul 2025",
+      "cover": "photos/thumbs/sin_1.jpg"
     }
   ]
 }
