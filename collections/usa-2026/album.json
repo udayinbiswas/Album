@@ -521,11 +521,11 @@
       "from": "2026-09-22",
       "to": "2026-09-25",
       "arriveBy": "flight",
-      "note": "I spent September 22–25 exploring Boston on a solo trip. I walked the historic Freedom Trail, caught a baseball game at the iconic Fenway Park, explored Quincy Market and Boston Common, and visited the Boston Public Library, where the quiet reading rooms were quite an experience.",
+      "note": "I spent September 22–25 exploring Boston on a solo trip.",
       "groups": [
         {
           "category": "City Tour",
-          "caption": "",
+          "caption": "I walked the historic Freedom Trail, caught a baseball game at the iconic Fenway Park, explored Quincy Market and Boston Common, and visited the Boston Public Library, where the quiet reading rooms were quite an experience.",
           "photos": [
             {
               "file": "photos/bos_5.jpg",
@@ -587,7 +587,7 @@
         },
         {
           "category": "Food",
-          "caption": "I was hoping to buy the hot dog at Fenway Park for 5$ but turns out, it had beef! I tried the restaurants near my hostel such as The Q and Dave's Hot Chicken. Bananas and pretzels pretty much made up my breakfast - cheap and filling.",
+          "caption": "I was hoping to buy the hot dog at Fenway Park for 5$ but could not as it had beef. I tried the restaurants near my hostel such as The Q and Dave's Hot Chicken. Bananas and pretzels pretty much made up my breakfast.",
           "photos": [
             {
               "file": "photos/bos_4.jpg",
@@ -694,7 +694,7 @@
       "groups":  [
         {
           "category": "City Tour",
-          "caption": "After reaching Portland, I hopped on the Number 1 bus to the Eastern Promenade and explored the historic Old Port district. I also took a city bus tour that covered the iconic Portland Head Light and offered some lovely views of the city.",
+          "caption": "After reaching Portland, I hopped on the Number 1 bus to the Eastern Promenade and explored the historic Old Port district. I also took a city bus tour that covered the iconic Portland Head Light.",
           "photos": [
             {
               "file": "photos/por_2.jpg",
@@ -937,7 +937,7 @@
         },
         {
           "category": "Hostel",
-          "caption": "Apple Hostels - I was in a dorm room (6 people) for around 65$ a night. The location was excellent, with Independence Hall at a 5 minute walking distance. Made some friends and played pool and had good conversations. :)",
+          "caption": "Apple Hostels - I was in a dorm room (6 people) for around 65$ a night. The location was excellent, with Independence Hall at a 5 minute walking distance. Made some friends and we played pool. :)",
           "photos": [
             {
               "file": "photos/phi_6.jpg",
@@ -1093,7 +1093,7 @@
         },
         {
           "category": "Food",
-          "caption": "I mostly relied on affordable fast-food options like McDonald's and Chipotle, along with ready-to-eat meals from Trader Joe's, particularly their Chicken Caesar salads and sandwiches. They were budget-friendly, convenient, and filling, making them perfect for the trip!",
+          "caption": "I mostly relied on affordable fast-food options like McDonald's and Chipotle, along with ready-to-eat meals from Trader Joe's, particularly their Chicken Caesar salads and sandwiches. They were budget-friendly and convenient!",
           "photos": [
             {
               "file": "photos/was_19.jpg",
@@ -1168,11 +1168,11 @@
       "from": "2026-09-30",
       "to": "2026-10-04",
       "arriveBy": "train",
-      "note": "I spent September 30 to October 4 exploring New York City! I covered several iconic landmarks, including Central Park, the Statue of Liberty, Times Square and the Brooklyn Bridge. The city was buzzing with tourists from all over the world.",
+      "note": "I spent September 30 to October 4 exploring New York City! The city was buzzing with tourists from all over the world.",
       "groups": [
         {
           "category": "City Tour",
-          "caption": "So many landmarks in a single city! I used to take either the A or C train to reach Times Square and South Manhattan from my hostel.",
+          "caption": "So many landmarks in a single city! I covered several iconic landmarks, including Central Park, the Statue of Liberty, Times Square and the Brooklyn Bridge. I used to take either the A or C train to reach Times Square and South Manhattan from my hostel.",
           "photos": [
             {
               "file": "photos/ny_3.jpg",
@@ -1317,7 +1317,7 @@
         },
         {
           "category": "Hostel",
-          "caption": "Hi New York Hostel on 103rd Street, Upper West Side - - I was in a dormitory room (6 people) for around 75$ a night. It is a big hostel and close to the Central Park.",
+          "caption": "Hi New York Hostel on 103rd Street, Upper West Side - I was in a dormitory room (6 people) for around 75$ a night. It is a big hostel and close to the Central Park.",
           "photos": [
             {
               "file": "photos/ny_2.jpg",
