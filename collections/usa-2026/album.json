@@ -1,0 +1,1380 @@
+{
+  "version": 1,
+  "id": "usa-2026",
+  "title": "USA 2026",
+  "subtitle": "10 Sep – 5 Oct 2026",
+  "categories": [
+    "Running",
+    "Hiking",
+    "Museums",
+    "Food",
+    "National Park",
+    "Geothermal & volcanic",
+    "Bungy",
+    "City Tour",
+    "Hostel",
+    "Hotel",
+    "Home",
+    "Transport",
+    "Office",
+    "Others"
+  ],
+  "cover": "photos/sfo_9.jpg",
+  "stops": [
+    {
+      "id": "san_francisco",
+      "name": "San Francisco",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "We took a day trip to San Francisco, which is about an hour's drive from San Jose. It was a fantastic experience! The weather gets noticeably colder and windier around the Golden Gate Bridge.",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sfo_1_1.jpg",
+              "thumb": "photos/thumbs/sfo_1_1.jpg",
+              "caption": "Tram experience",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_2.jpg",
+              "thumb": "photos/thumbs/sfo_2.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_3.jpg",
+              "thumb": "photos/thumbs/sfo_3.jpg",
+              "caption": "Near Union Square",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_5.jpg",
+              "thumb": "photos/thumbs/sfo_5.jpg",
+              "caption": "Waymo Driverless Car",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_4.jpg",
+              "thumb": "photos/thumbs/sfo_4.jpg",
+              "caption": "Fisherman's Wharf",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_12.jpg",
+              "thumb": "photos/thumbs/sfo_12.jpg",
+              "caption": "Seals",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_6.jpg",
+              "thumb": "photos/thumbs/sfo_6.jpg",
+              "caption": "Old Navy Ship",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_8.jpg",
+              "thumb": "photos/thumbs/sfo_8.jpg",
+              "caption": "Fort Point view of GGB",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_9.jpg",
+              "thumb": "photos/thumbs/sfo_9.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },{
+              "file": "photos/sfo_11.jpg",
+              "thumb": "photos/thumbs/sfo_11.jpg",
+              "caption": "Beach Sunset",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sfo_7.jpg",
+              "thumb": "photos/thumbs/sfo_7.jpg",
+              "caption": "Chinatown",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sfo_10.jpg",
+              "thumb": "photos/thumbs/sfo_10.jpg",
+              "caption": "Aziza (Moroccan cuisine)",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yosemite",
+      "name": "Yosemite National Park",
+      "lat": 37.8651,
+      "lng": -119.5383,
+      "from": "2026-09-12",
+      "to": "2026-09-15",
+      "arriveBy": "drive",
+      "note": "We spent 3 days exploring Yosemite National Park, and it was an unforgettable experience! We hiked to Nevada Falls, got to see the iconic El Capitan and Half Dome, and walked among the magnificent giant sequoia trees.",
+      "groups": [
+        {
+          "category": "National Park",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/yos_1.jpg",
+              "thumb": "photos/thumbs/yos_1.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_2.jpg",
+              "thumb": "photos/thumbs/yos_2.jpg",
+              "caption": "El Capitan",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_3.jpg",
+              "thumb": "photos/thumbs/yos_3.jpg",
+              "caption": "Cook's Meadow",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_9.jpg",
+              "thumb": "photos/thumbs/yos_9.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_4.jpg",
+              "thumb": "photos/thumbs/yos_4.jpg",
+              "caption": "Glacier Point",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_14.jpg",
+              "thumb": "photos/thumbs/yos_14.jpg",
+              "caption": "Mariposa Grove of Sequoias",
+              "w": 2000,
+              "h": 1500
+            },{
+              "file": "photos/yos_15.jpg",
+              "thumb": "photos/thumbs/yos_15.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_16.jpg",
+              "thumb": "photos/thumbs/yos_16.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hiking",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/yos_12.jpg",
+              "thumb": "photos/thumbs/yos_12.jpg",
+              "caption": "Hiking starts",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_6.jpg",
+              "thumb": "photos/thumbs/yos_6.jpg",
+              "caption": "Motivated hiker",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_7.jpg",
+              "thumb": "photos/thumbs/yos_7.jpg",
+              "caption": "Tiring ascent",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_8.jpg",
+              "thumb": "photos/thumbs/yos_8.jpg",
+              "caption": "Time for a selfie",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_10.jpg",
+              "thumb": "photos/thumbs/yos_10.jpg",
+              "caption": "Nevada Falls summit",
+              "w": 2000,
+              "h": 1500
+            },{
+              "file": "photos/yos_11.jpg",
+              "thumb": "photos/thumbs/yos_11.jpg",
+              "caption": "Nevada Falls",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_17.jpg",
+              "thumb": "photos/thumbs/yos_17.jpg",
+              "caption": "Black Bear",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hotel",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/yos_5.jpg",
+              "thumb": "photos/thumbs/yos_5.jpg",
+              "caption": "Yosemite Lodge",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/yos_13.jpg",
+              "thumb": "photos/thumbs/yos_13.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "san_jose",
+      "name": "San Jose",
+      "lat": 37.3387,
+      "lng": -121.8853,
+      "from": "2026-09-15",
+      "to": "2026-09-21",
+      "arriveBy": "drive",
+      "note": "I spent a lovely week in San Jose from September 10 to 12 and September 15 to 21, staying at my uncle and aunt's home. I also visited the Adobe office for a few days, went on morning runs, and enjoyed lots of delicious homemade food. It was a wonderful mix of family time, work, and exploring the city!",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sj_3.jpg",
+              "thumb": "photos/thumbs/sj_3.jpg",
+              "caption": "San Pedro Square Market",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_4.jpg",
+              "thumb": "photos/thumbs/sj_4.jpg",
+              "caption": "Google, Mountain View",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_5.jpg",
+              "thumb": "photos/thumbs/sj_5.jpg",
+              "caption": "Aunt's Taichi performance",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_21.jpg",
+              "thumb": "photos/thumbs/sj_21.jpg",
+              "caption": "Levi Stadium, Santa Clara",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_22.jpg",
+              "thumb": "photos/thumbs/sj_22.jpg",
+              "caption": "LAFC vs San Jose 2-2",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_23.jpg",
+              "thumb": "photos/thumbs/sj_23.jpg",
+              "caption": "Hugo Lloris (2018 France WC winner and Captain)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_24.jpg",
+              "thumb": "photos/thumbs/sj_24.jpg",
+              "caption": "Sunshine and smiles",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_25.jpg",
+              "thumb": "photos/thumbs/sj_25.jpg",
+              "caption": "Stanford University",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Office",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sj_8.jpg",
+              "thumb": "photos/thumbs/sj_8.jpg",
+              "caption": "Founder's building",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_9.jpg",
+              "thumb": "photos/thumbs/sj_9.jpg",
+              "caption": "Gaming room",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_10.jpg",
+              "thumb": "photos/thumbs/sj_10.jpg",
+              "caption": "Lounge near AR/VR room",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_11.jpg",
+              "thumb": "photos/thumbs/sj_11.jpg",
+              "caption": "Cafeteria",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_13.jpg",
+              "thumb": "photos/thumbs/sj_13.jpg",
+              "caption": "Bridge to East and West Buildings",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_14.jpg",
+              "thumb": "photos/thumbs/sj_14.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_16.jpg",
+              "thumb": "photos/thumbs/sj_16.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_18.jpg",
+              "thumb": "photos/thumbs/sj_18.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sj_6.jpg",
+              "thumb": "photos/thumbs/sj_6.jpg",
+              "caption": "Mango Dessert (Mountain View)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_12.jpg",
+              "thumb": "photos/thumbs/sj_12.jpg",
+              "caption": "Salmon (Office)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_17.jpg",
+              "thumb": "photos/thumbs/sj_17.jpg",
+              "caption": "Chicken Brocolli Pizza (Office)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_19.jpg",
+              "thumb": "photos/thumbs/sj_19.jpg",
+              "caption": "Cheese (Trader Joe's)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_27.jpg",
+              "thumb": "photos/thumbs/sj_27.jpg",
+              "caption": "Biryani and Okra",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Running",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sj_1.jpg",
+              "thumb": "photos/thumbs/sj_1.jpg",
+              "caption": "Uncle's friends group",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_2.jpg",
+              "thumb": "photos/thumbs/sj_2.jpg",
+              "caption": "5 miles practice",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_20.jpg",
+              "thumb": "photos/thumbs/sj_20.jpg",
+              "caption": "Volunteering work at Los Gatos",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Home",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/sj_7.jpg",
+              "thumb": "photos/thumbs/sj_7.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_15.jpg",
+              "thumb": "photos/thumbs/sj_15.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_26.jpg",
+              "thumb": "photos/thumbs/sj_26.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/sj_28.jpg",
+              "thumb": "photos/thumbs/sj_28.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "lat": 42.3611,
+      "lng": -71.0571,
+      "from": "2026-09-22",
+      "to": "2026-09-25",
+      "arriveBy": "flight",
+      "note": "I spent September 22–25 exploring Boston on a solo trip. I walked the historic Freedom Trail, caught a baseball game at the iconic Fenway Park, explored Quincy Market and Boston Common, and visited the beautiful Boston Public Library, where the quiet reading rooms were quite an experience. Boston's rich history, charming streets, and vibrant atmosphere made it a wonderful city to explore solo!",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/bos_5.jpg",
+              "thumb": "photos/thumbs/bos_5.jpg",
+              "caption": "Red Sox vs Cleveland Guardians",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_6.jpg",
+              "thumb": "photos/thumbs/bos_6.jpg",
+              "caption": "A packed Fenway Park",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_9.jpg",
+              "thumb": "photos/thumbs/bos_9.jpg",
+              "caption": "Boston Common",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_11.jpg",
+              "thumb": "photos/thumbs/bos_11.jpg",
+              "caption": "Old State House",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_12.jpg",
+              "thumb": "photos/thumbs/bos_12.jpg",
+              "caption": "Quincy Market",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_13.jpg",
+              "thumb": "photos/thumbs/bos_13.jpg",
+              "caption": "Faneuil Hall",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_14.jpg",
+              "thumb": "photos/thumbs/bos_14.jpg",
+              "caption": "Boston Public Library",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_18.jpg",
+              "thumb": "photos/thumbs/bos_18.jpg",
+              "caption": "Public Garden",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "I was hoping to buy the hot dog at Fenway Park for 5$ but turns out, it was beef! I tried the restaurants near my hostel such as The Q and Dave's Hot Chicken. Bananas and pretzels pretty much made up my breakfast - cheap and filling.",
+          "photos": [
+            {
+              "file": "photos/bos_4.jpg",
+              "thumb": "photos/thumbs/bos_4.jpg",
+              "caption": "Dave's Hot Chicken",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_10.jpg",
+              "thumb": "photos/thumbs/bos_10.jpg",
+              "caption": "Chipotle",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_15.jpg",
+              "thumb": "photos/thumbs/bos_15.jpg",
+              "caption": "Trader Joe's",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_16.jpg",
+              "thumb": "photos/thumbs/bos_16.jpg",
+              "caption": "Morning breakfast shopping",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_17.jpg",
+              "thumb": "photos/thumbs/bos_17.jpg",
+              "caption": "Soup Dumplings at The Q",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_19.jpg",
+              "thumb": "photos/thumbs/bos_19.jpg",
+              "caption": "Pork-Cheese Snack for 3.5$",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hostel",
+          "caption": "Hi Boston Hostel - I was in a dormitory room (4 people) for around 65$ a night. The location was excellent, with Boston Trail and South Station at a 5 minute walking distance.",
+          "photos": [
+            {
+              "file": "photos/bos_3.jpg",
+              "thumb": "photos/thumbs/bos_3.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_7.jpg",
+              "thumb": "photos/thumbs/bos_7.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_8.jpg",
+              "thumb": "photos/thumbs/bos_8.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Transport",
+          "caption": "When I arrived in Boston, I took the Silver Line bus from Boston Logan Airport to the South Station for free. Boston South Station provides excellent connectivity to other cities via bus and trains.",
+          "photos": [
+            {
+              "file": "photos/bos_1.jpg",
+              "thumb": "photos/thumbs/bos_1.jpg",
+              "caption": "Silver line bus from Airport to South Station (free)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/bos_2.jpg",
+              "thumb": "photos/thumbs/bos_2.jpg",
+              "caption": "Boston South Station",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portland",
+      "name": "Portland",
+      "lat": 43.6708,
+      "lng": -70.2844,
+      "from": "2026-09-24",
+      "to": "2026-09-24",
+      "arriveBy": "drive",
+      "note": "I took a spontaneous solo day trip to Portland, Maine, from Boston, travelling by Concord Coach Lines. In fact, I planned the entire day while on the bus! After reaching Portland, I hopped on the Number 1 bus to the Eastern Promenade and explored the historic Old Port district. I also took a city bus tour that covered the iconic Portland Head Light and offered some lovely views of the city. It was a fun, spontaneous adventure!",
+      "groups":  [
+        {
+          "category": "City Tour",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/por_2.jpg",
+              "thumb": "photos/thumbs/por_2.jpg",
+              "caption": "Eastern Promenade",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_1.jpg",
+              "thumb": "photos/thumbs/por_1.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_3.jpg",
+              "thumb": "photos/thumbs/por_3.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_7.jpg",
+              "thumb": "photos/thumbs/por_7.jpg",
+              "caption": "Portland City bus tour",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_8.jpg",
+              "thumb": "photos/thumbs/por_8.jpg",
+              "caption": "Eastern Promenade",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_9.jpg",
+              "thumb": "photos/thumbs/por_9.jpg",
+              "caption": "Fort Williams Park",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_12.jpg",
+              "thumb": "photos/thumbs/por_12.jpg",
+              "caption": "Portland Head Light",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_10.jpg",
+              "thumb": "photos/thumbs/por_10.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_11.jpg",
+              "thumb": "photos/thumbs/por_11.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "Portland is famous for its lobster rolls and potato donuts. Lobster rolls are priced at 30$ (+ 20% tip) but so delicious - it was very buttery and soft.",
+          "photos": [
+            {
+              "file": "photos/por_4.jpg",
+              "thumb": "photos/thumbs/por_4.jpg",
+              "caption": "Waiting at The Holy Donut",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_5.jpg",
+              "thumb": "photos/thumbs/por_5.jpg",
+              "caption": "Potato Donuts at 5$",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_6.jpg",
+              "thumb": "photos/thumbs/por_6.jpg",
+              "caption": "Apple Cinnamon and Chocolate Coconut Donuts",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_13.jpg",
+              "thumb": "photos/thumbs/por_13.jpg",
+              "caption": "Luke's Lobster",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_14.jpg",
+              "thumb": "photos/thumbs/por_14.jpg",
+              "caption": "Lobster roll",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge",
+      "lat": 42.3736,
+      "lng": -71.1106,
+      "from": "2026-09-25",
+      "to": "2026-09-25",
+      "arriveBy": "other",
+      "note": "I spent a day exploring Cambridge on September 25, catching a 2.5$ subway ride from Boston. I visited the iconic Harvard University and MIT campus. I felt Harvard was a little overhyped. MIT, on the other hand, was a highlight! The campus had a great vibe, and the beautiful fall foliage around the university made the visit even more special.",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/cam_2.jpg",
+              "thumb": "photos/thumbs/cam_2.jpg",
+              "caption": "Harvard entrance",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/cam_3.jpg",
+              "thumb": "photos/thumbs/cam_3.jpg",
+              "caption": "Harvard Yard",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/cam_4.jpg",
+              "thumb": "photos/thumbs/cam_4.jpg",
+              "caption": "MIT Dome Building",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/cam_5.jpg",
+              "thumb": "photos/thumbs/cam_5.jpg",
+              "caption": "Charles River",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/cam_6.jpg",
+              "thumb": "photos/thumbs/cam_6.jpg",
+              "caption": "MIT",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/cam_7.png",
+              "thumb": "photos/thumbs/cam_7.png",
+              "caption": "MIT and me",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "from": "2026-09-26",
+      "to": "2026-09-28",
+      "arriveBy": "drive",
+      "note": "I had originally planned to visit Cape Cod from September 26–28, but a Nor'easter storm forced me to change my plans and head to Philadelphia instead. I wasn't expecting much from the city, but it turned out to be a surprisingly pleasant experience! I visited the iconic Liberty Bell and Independence Hall, where the Declaration of Independence and the US Constitution were debated and adopted. While I did notice some homeless people and individuals struggling with drug addiction in parts of the city, overall, Philadelphia was a lovely surprise and well worth the visit!",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "It was easy to cover all these landmarks which were at a walking distance from the hostel.",
+          "photos": [
+            {
+              "file": "photos/phi_1.jpg",
+              "thumb": "photos/thumbs/phi_1.jpg",
+              "caption": "Independence Hall",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_2.jpg",
+              "thumb": "photos/thumbs/phi_2.jpg",
+              "caption": "Liberty Bell",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_4.jpg",
+              "thumb": "photos/thumbs/phi_4.jpg",
+              "caption": "Cool Graffiti",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_5.jpg",
+              "thumb": "photos/thumbs/phi_5.jpg",
+              "caption": "Elfreth's Alley",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_7.jpg",
+              "thumb": "photos/thumbs/phi_7.jpg",
+              "caption": "City Hall",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "I visited the Reading Terminal Market, known for its iconic cheesesteaks. Unfortunately, I couldn't try the beef-based specialties so I headed out with some cookies.",
+          "photos": [
+            {
+              "file": "photos/phi_8.jpg",
+              "thumb": "photos/thumbs/phi_8.jpg",
+              "caption": "Dark Chocolate at La Colombe",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_3.jpg",
+              "thumb": "photos/thumbs/phi_3.jpg",
+              "caption": "Terminal Reading Market",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hostel",
+          "caption": "Apple Hostels of Philadelphia - I was in a dormitory room (6 people) for around 65$ a night. The location was excellent, with Independence Hall at a 5 minute walking distance. Made some friends and played pool and had good conversations. :)",
+          "photos": [
+            {
+              "file": "photos/phi_6.jpg",
+              "thumb": "photos/thumbs/phi_6.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/phi_9.jpg",
+              "thumb": "photos/thumbs/phi_9.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "lat": 38.9073,
+      "lng": -77.0369,
+      "from": "2026-09-28",
+      "to": "2026-09-30",
+      "arriveBy": "drive",
+      "note": "I spent September 28–30 in Washington, D.C., and it turned out to be my favourite city of the entire trip! I explored the National Mall, walking all the way from the US Capitol to the Lincoln Memorial, and visited several Smithsonian museums. One of the best things was that the major museums and attractions were free to enter, which was such a refreshing experience!",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "Covered everything in a single day - it was like a marathon and must be 15-20kms.",
+          "photos": [
+            {
+              "file": "photos/was_2.jpg",
+              "thumb": "photos/thumbs/was_2.jpg",
+              "caption": "White House",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_3.jpg",
+              "thumb": "photos/thumbs/was_3.jpg",
+              "caption": "Washington Monument",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_4.jpg",
+              "thumb": "photos/thumbs/was_4.jpg",
+              "caption": "Lincoln Memorial",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_5.jpg",
+              "thumb": "photos/thumbs/was_5.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_6.jpg",
+              "thumb": "photos/thumbs/was_6.jpg",
+              "caption": "Thomas Jefferson Memorial",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_17.jpg",
+              "thumb": "photos/thumbs/was_17.jpg",
+              "caption": "US Capitol",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_18.jpg",
+              "thumb": "photos/thumbs/was_18.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_23.jpg",
+              "thumb": "photos/thumbs/was_23.jpg",
+              "caption": "Carnegie Library",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Museums",
+          "caption": "",
+          "photos": [
+            {
+              "file": "photos/was_7.jpg",
+              "thumb": "photos/thumbs/was_7.jpg",
+              "caption": "National Museum of Natural History",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_8.jpg",
+              "thumb": "photos/thumbs/was_8.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_9.jpg",
+              "thumb": "photos/thumbs/was_9.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_10.jpg",
+              "thumb": "photos/thumbs/was_10.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_13.jpg",
+              "thumb": "photos/thumbs/was_13.jpg",
+              "caption": "National Air and Space Museum",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_14.jpg",
+              "thumb": "photos/thumbs/was_14.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_15.jpg",
+              "thumb": "photos/thumbs/was_15.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_16.jpg",
+              "thumb": "photos/thumbs/was_16.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "I mostly relied on affordable fast-food options like McDonald's and Chipotle, along with ready-to-eat meals from Trader Joe's, particularly their Chicken Caesar salads and sandwiches. They were budget-friendly, convenient, and filling, making them perfect for the trip!",
+          "photos": [
+            {
+              "file": "photos/was_19.jpg",
+              "thumb": "photos/thumbs/was_19.jpg",
+              "caption": "Trader Joe's salads",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_25.jpg",
+              "thumb": "photos/thumbs/was_25.jpg",
+              "caption": "Latte at Starbucks, Union Square Station",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hostel",
+          "caption": "HighRoad Hotel - the neigbourhood was very good and I liked the hostel dorm rooms (3 people sharing).",
+          "photos": [
+            {
+              "file": "photos/was_1.jpg",
+              "thumb": "photos/thumbs/was_1.jpg",
+              "caption": "Hostel outside view",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_22.jpg",
+              "thumb": "photos/thumbs/was_22.jpg",
+              "caption": "Dorm room",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Transport",
+          "caption": "Took the Woodley Park metro to reach the Union Square station and the Capitol. I took an Amtrak train from DC to reach New York City on 30th September.",
+          "photos": [
+            {
+              "file": "photos/was_21.jpg",
+              "thumb": "photos/thumbs/was_21.jpg",
+              "caption": "Woodley Park Metro",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_20.jpg",
+              "thumb": "photos/thumbs/was_20.jpg",
+              "caption": "Amtrak train, Union Square",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/was_24.jpg",
+              "thumb": "photos/thumbs/was_24.jpg",
+              "caption": "18th Street NW",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new_york",
+      "name": "New York",
+      "lat": 40.776676,
+      "lng": -73.971321,
+      "from": "2026-09-30",
+      "to": "2026-10-04",
+      "arriveBy": "train",
+      "note": "I spent September 30 to October 4 exploring New York City, and it was truly an unforgettable experience! I covered several iconic landmarks, including Central Park, the Statue of Liberty, Times Square, the stunning skyline view from Summit One Vanderbilt, and the Brooklyn Bridge. The city was buzzing with tourists from all over the world, and there was always something happening around every corner.",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "So many landmarks in a single city! I used to take either the A or C train to reach Times Square and South Manhattan from my hostel.",
+          "photos": [
+            {
+              "file": "photos/ny_3.jpg",
+              "thumb": "photos/thumbs/ny_3.jpg",
+              "caption": "Central Park",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_4.jpg",
+              "thumb": "photos/thumbs/ny_4.jpg",
+              "caption": "Snow Leopard at Central Park Zoo",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_5.jpg",
+              "thumb": "photos/thumbs/ny_5.jpg",
+              "caption": "Little Nicky Rock",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_7.jpg",
+              "thumb": "photos/thumbs/ny_7.jpg",
+              "caption": "Grand Central Station",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_18.jpg",
+              "thumb": "photos/thumbs/ny_18.jpg",
+              "caption": "Times Square",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_19.jpg",
+              "thumb": "photos/thumbs/ny_19.jpg",
+              "caption": "Empire States Building view",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_20.jpg",
+              "thumb": "photos/thumbs/ny_20.jpg",
+              "caption": "Summit One Vanderbilt",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_17.jpg",
+              "thumb": "photos/thumbs/ny_17.jpg",
+              "caption": "Times Square at night",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_8.jpg",
+              "thumb": "photos/thumbs/ny_8.jpg",
+              "caption": "Statue of Liberty",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_9.jpg",
+              "thumb": "photos/thumbs/ny_9.jpg",
+              "caption": "New York Stock Exchange Building",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_10.jpg",
+              "thumb": "photos/thumbs/ny_10.jpg",
+              "caption": "Chargin Bull, Wall St.",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_11.jpg",
+              "thumb": "photos/thumbs/ny_11.jpg",
+              "caption": "9/11 Memorial",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_12.jpg",
+              "thumb": "photos/thumbs/ny_12.jpg",
+              "caption": "Brooklyn Bridge",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_21.jpg",
+              "thumb": "photos/thumbs/ny_21.jpg",
+              "caption": "The Vessel",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_22.jpg",
+              "thumb": "photos/thumbs/ny_22.jpg",
+              "caption": "Pier 57 (near Little Island)",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Food",
+          "caption": "A diverse range of cuisines and fast food options in this city.",
+          "photos": [
+            {
+              "file": "photos/ny_13.jpg",
+              "thumb": "photos/thumbs/ny_13.jpg",
+              "caption": "Chipotle",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_16.jpg",
+              "thumb": "photos/thumbs/ny_16.jpg",
+              "caption": "Joe's Pizza near Wall St.",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_15.jpg",
+              "thumb": "photos/thumbs/ny_15.jpg",
+              "caption": "Margarita Pizza at Joe's",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_23.jpg",
+              "thumb": "photos/thumbs/ny_23.jpg",
+              "caption": "Cocktails at Mace",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "category": "Hostel",
+          "caption": "Hi New York Hostel on 103rd Street, Upper West Side - a huge hostel with lot of facilities and close to the Central Park.",
+          "photos": [
+            {
+              "file": "photos/ny_2.jpg",
+              "thumb": "photos/thumbs/ny_2.jpg",
+              "caption": "Hostel Cafeteria",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_1.jpg",
+              "thumb": "photos/thumbs/ny_1.jpg",
+              "caption": "Dorm room (6 people)",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/ny_14.jpg",
+              "thumb": "photos/thumbs/ny_14.jpg",
+              "caption": "Hostel Backside",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new_jersey",
+      "name": "New Jersey",
+      "lat": 40.7191,
+      "lng": -74.0506,
+      "from": "2026-10-03",
+      "to": "2026-10-03",
+      "arriveBy": "other",
+      "note": "I spent some time in New Jersey visiting a friend's apartment, which offered a lovely view of the New York City skyline.",
+      "groups": [
+        {
+          "category": "City Tour",
+          "caption": "A lot of Indians love to stay here and call it their home.",
+          "photos": [
+            {
+              "file": "photos/jer_1.jpg",
+              "thumb": "photos/thumbs/jer_1.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/jer_2.jpg",
+              "thumb": "photos/thumbs/jer_2.jpg",
+              "caption": "",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
