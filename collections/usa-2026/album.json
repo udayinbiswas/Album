@@ -763,7 +763,7 @@
         },
         {
           "category": "Food",
-          "caption": "Portland is famous for its lobster rolls and potato donuts. Lobster rolls are priced at 30$ (+ 20% tip) but so delicious - it was very buttery and soft.",
+          "caption": "Portland is famous for its lobster rolls and potato donuts. The lobster rolls were quite expensive at $30 (+20% tip), but absolutely worth it! They were incredibly buttery, soft, and delicious.",
           "photos": [
             {
               "file": "photos/por_4.jpg",
@@ -1352,11 +1352,11 @@
       "from": "2026-10-03",
       "to": "2026-10-03",
       "arriveBy": "other",
-      "note": "I spent some time in New Jersey visiting a friend's apartment, which offered a lovely view of the New York City skyline.",
+      "note": "I spent some time in New Jersey visiting a friend's apartment, which offered a lovely view of the New York City skyline. A lot of Indians love to stay here and call it their home.",
       "groups": [
         {
           "category": "City Tour",
-          "caption": "A lot of Indians love to stay here and call it their home.",
+          "caption": "",
           "photos": [
             {
               "file": "photos/jer_1.jpg",
@@ -1368,7 +1368,7 @@
             {
               "file": "photos/jer_2.jpg",
               "thumb": "photos/thumbs/jer_2.jpg",
-              "caption": "",
+              "caption": "Friend's apartment view",
               "w": 2000,
               "h": 1500
             }
