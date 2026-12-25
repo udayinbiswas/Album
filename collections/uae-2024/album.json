@@ -2,7 +2,7 @@
   "version": 1,
   "id": "uae-2024",
   "title": "UAE 2024",
-  "subtitle": "21 Mar-30 Mar 2024",
+  "subtitle": "23 Mar-31 Mar 2024",
   "categories": [
     "Running",
     "Hiking",
@@ -20,5 +20,40 @@
     "Others"
   ],
   "cover": "photos/dub_1.jpg",
-  "stops": []
+  "stops": [
+
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "lat": 25.276987,
+      "lng": 55.296249,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "al-madam",
+      "name": "Al Madam",
+      "lat": 24.9736,
+      "lng": 55.7778,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    }
+  ]
 }
