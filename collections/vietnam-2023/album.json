@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "id": "vietnam-2024",
+  "title": "Vietnam 2024",
+  "subtitle": "10 Aug-21 Aug 2023",
+  "categories": [
+    "Running",
+    "Hiking",
+    "Museums",
+    "Food",
+    "National Park",
+    "Geothermal & volcanic",
+    "Bungy",
+    "City Tour",
+    "Hostel",
+    "Hotel",
+    "Home",
+    "Transport",
+    "Office",
+    "Others"
+  ],
+  "cover": "photos/nha_1.jpg",
+  "stops": [
+    {
+      "id": "mekong-delta",
+      "name": "Mekong Delta",
+      "lat": 10.04,
+      "lng": 105.80,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "ho-chi-minh",
+      "name": "Ho Chi Minh",
+      "lat": 10.7756,
+      "lng": 106.62965,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "flight",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "nha-trang",
+      "name": "Nha Trang",
+      "lat": 12.24507,
+      "lng": 109.19432,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "hanoi",
+      "name": "Hanoi",
+      "lat": 21.0245,
+      "lng": 105.8412,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "halong_bay",
+      "name": "Halong Bay",
+      "lat": 20.84,
+      "lng": 107.17,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    }
+  ]
+}

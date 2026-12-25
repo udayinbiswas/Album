@@ -23,6 +23,12 @@
       "title": "UAE 2024",
       "subtitle": "21 Mar-30 Mar 2024",
       "cover": "photos/thumbs/dub_1.jpg"
+    },
+    {
+      "id": "vietnam-2024",
+      "title": "Vietnam 2024",
+      "subtitle": "10 Aug-21 Aug 2023",
+      "cover": "photos/thumbs/nha_1.jpg"
     }
   ]
 }
