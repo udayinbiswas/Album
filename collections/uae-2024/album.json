@@ -44,6 +44,17 @@
       "groups": []
     },
     {
+      "id": "yas-island",
+      "name": "Yas Island",
+      "lat": 24.4978,
+      "lng": 54.6056,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
       "id": "abu-dhabi",
       "name": "Abu Dhabi",
       "lat": 24.4539,
