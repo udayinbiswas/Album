@@ -22,10 +22,10 @@
   "cover": "photos/dub_1.jpg",
   "stops": [
     {
-      "id": "dubai",
-      "name": "Dubai",
-      "lat": 25.276987,
-      "lng": 55.296249,
+      "id": "dubai-downtown",
+      "name": "Dubai Downtown",
+      "lat": 25.1941,
+      "lng": 55.2781,
       "from": "2026-09-10",
       "to": "2026-09-11",
       "arriveBy": "flight",
@@ -37,6 +37,17 @@
       "name": "Al Madam",
       "lat": 24.9736,
       "lng": 55.7778,
+      "from": "2026-09-10",
+      "to": "2026-09-11",
+      "arriveBy": "drive",
+      "note": "",
+      "groups": []
+    },
+    {
+      "id": "dubai-palm-jumeirah",
+      "name": "Palm Jumeirah, Dubai",
+      "lat": 25.1941,
+      "lng": 55.2781,
       "from": "2026-09-10",
       "to": "2026-09-11",
       "arriveBy": "drive",
