@@ -39,7 +39,7 @@
       "lng": 106.62965,
       "from": "2026-09-10",
       "to": "2026-09-11",
-      "arriveBy": "flight",
+      "arriveBy": "drive",
       "note": "",
       "groups": []
     },
@@ -50,7 +50,7 @@
       "lng": 109.19432,
       "from": "2026-09-10",
       "to": "2026-09-11",
-      "arriveBy": "drive",
+      "arriveBy": "train",
       "note": "",
       "groups": []
     },
@@ -61,7 +61,7 @@
       "lng": 105.8412,
       "from": "2026-09-10",
       "to": "2026-09-11",
-      "arriveBy": "drive",
+      "arriveBy": "flight",
       "note": "",
       "groups": []
     },
