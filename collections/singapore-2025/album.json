@@ -2,7 +2,7 @@
   "version": 1,
   "id": "singapore-2025",
   "title": "Singapore 2025",
-  "subtitle": "10 Sep – 5 Oct 2026",
+  "subtitle": "17 Jul – 21 Jul 2025",
   "categories": [
     "Running",
     "Hiking",
@@ -26,8 +26,8 @@
       "name": "Little India",
       "lat": 1.3065,
       "lng": 103.8518,
-      "from": "2026-09-10",
-      "to": "2026-09-11",
+      "from": "2025-07-17",
+      "to": "2025-07-21",
       "arriveBy": "flight",
       "note": "",
       "groups": []
@@ -37,8 +37,8 @@
       "name": "Sentosa",
       "lat": 1.248,
       "lng": 103.830,
-      "from": "2026-09-10",
-      "to": "2026-09-11",
+      "from": "2025-07-17",
+      "to": "2025-07-21",
       "arriveBy": "drive",
       "note": "",
       "groups": []
@@ -48,8 +48,8 @@
       "name": "Singapore Central Area",
       "lat": 1.2917,
       "lng": 103.8500,
-      "from": "2026-09-10",
-      "to": "2026-09-11",
+      "from": "2025-07-17",
+      "to": "2025-07-21",
       "arriveBy": "drive",
       "note": "",
       "groups": []
@@ -59,8 +59,8 @@
       "name": "Pulau Ubin",
       "lat": 1.40944,
       "lng": 103.96000,
-      "from": "2026-09-10",
-      "to": "2026-09-11",
+      "from": "2025-07-17",
+      "to": "2025-07-21",
       "arriveBy": "drive",
       "note": "",
       "groups": []
@@ -70,8 +70,8 @@
       "name": "Changi Airport",
       "lat": 1.359167,
       "lng": 103.989441,
-      "from": "2026-09-10",
-      "to": "2026-09-11",
+      "from": "2025-07-17",
+      "to": "2025-07-21",
       "arriveBy": "drive",
       "note": "",
       "groups": []
