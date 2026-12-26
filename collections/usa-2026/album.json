@@ -680,19 +680,19 @@
       "groups":  [
         {
           "category": "City Tour",
-          "caption": "After reaching Portland by a Concord Coach Lines bus, I hopped on the Number 1 bus to the Eastern Promenade and then went the Old Port district. I also took a city bus tour that covered the iconic Portland Head Light.",
+          "caption": "After reaching Portland by a Concord Coach Lines bus, I hopped on the Number 1 bus to the Eastern Promenade and went on to the Old Port district. I also took a city bus tour that covered the iconic Portland Head Light.",
           "photos": [
-            {
-              "file": "photos/por_2.jpg",
-              "thumb": "photos/thumbs/por_2.jpg",
-              "caption": "Eastern Promenade",
-              "w": 2000,
-              "h": 1500
-            },
             {
               "file": "photos/por_1.jpg",
               "thumb": "photos/thumbs/por_1.jpg",
               "caption": "",
+              "w": 2000,
+              "h": 1500
+            },
+            {
+              "file": "photos/por_2.jpg",
+              "thumb": "photos/thumbs/por_2.jpg",
+              "caption": "Eastern Promenade",
               "w": 2000,
               "h": 1500
             },
