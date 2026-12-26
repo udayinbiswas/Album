@@ -334,7 +334,7 @@
             {
               "file": "photos/sj_24.jpg",
               "thumb": "photos/thumbs/sj_24.jpg",
-              "caption": "Sunshine and smiles",
+              "caption": "",
               "w": 2000,
               "h": 1500
             },
@@ -440,13 +440,6 @@
               "caption": "Cheese (Trader Joe's)",
               "w": 2000,
               "h": 1500
-            },
-            {
-              "file": "photos/sj_27.jpg",
-              "thumb": "photos/thumbs/sj_27.jpg",
-              "caption": "Biryani and Okra",
-              "w": 2000,
-              "h": 1500
             }
           ]
         },
@@ -454,13 +447,6 @@
           "category": "Running",
           "caption": "",
           "photos": [
-            {
-              "file": "photos/sj_1.jpg",
-              "thumb": "photos/thumbs/sj_1.jpg",
-              "caption": "Uncle's friends group",
-              "w": 2000,
-              "h": 1500
-            },
             {
               "file": "photos/sj_2.jpg",
               "thumb": "photos/thumbs/sj_2.jpg",
